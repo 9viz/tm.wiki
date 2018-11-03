@@ -6,7 +6,7 @@ Start reading this page where you will learn how to use `tm` to its fullest.
 Color files are used by `tm` to write templates. Passing a color file to `tm` is easy, launch `tm -c /path/to/color/file`.
 The way color files should be laid out is simple. They are a raw text file containing 16 colors separated with a new line.
 
-A sample color file is given below. (It's viking for those who're wondering the name)
+A sample color file is given below. (It's viking for those who're wondering)
 
 ```
 #2b2c2b
