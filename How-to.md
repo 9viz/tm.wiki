@@ -30,9 +30,9 @@ A sample color file is given below. (It's viking for those who're wondering)
 `tm` will do its magic and create files out of it!
 
 # Setting a wallpaper
-`tm` has an optional `-w` argument which you can use to set a wallpaper! It uses feh as its backend, so make sure you have it installed on your machine.
+`tm` has an optional `-w` argument which you can use to set a wallpaper! It uses feh as its backend, so make sure you have it installed on your machine. `-w` argument takes a list of path to wallpapers and selects one from random if there is more one path!
 
-To set a wallpaper, simply do `tm -w /path/to/wallpaper`.
+To set a wallpaper, simply do `tm -w /path/to/wallpaper /path/to/wallpaper1`.
 
 # Storage of template and output files
 By default, `tm` uses `$XDG_CACHE_HOME/tm` env to store template and output files. If not set, it falls back to `~/.cache/tm`. From now on, we will use `tm_cache` to refer `tm`'s cache.
