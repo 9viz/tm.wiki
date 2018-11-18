@@ -80,3 +80,4 @@ An example of an automation file is given below.
     "$HOME/etc/colors/twilight" : [ "$HOME/var/pictures/wallpapers/winter_tree.png", "$HOME/var/pictures/wallpapers/xmas_trees_row.png" ],
     "cafter" : [ "$HOME/bin/rice" ]
 }
+```
