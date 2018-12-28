@@ -37,12 +37,12 @@ To set a wallpaper, simply do `tm -w /path/to/wallpaper /path/to/wallpaper1`.
 # Storage of template and output files
 By default, `tm` uses `$XDG_CACHE_HOME/tm` env to store template and output files. If not set, it falls back to `~/.cache/tm`. From now on, we will use `tm_cache` to refer `tm`'s cache.
 
-All the templates are stored in `tm_cache/templates` and the output files are stored in `tm_cache/colors`. As of now, `tm` has st, dwm, json, shell, tabbed and dmenu template files.higli It is really easy to add new templates to tm. The next section highlights the process
+All the templates are stored in `tm_cache/templates` and the output files are stored in `tm_cache/colors`. As of now, `tm` has st, dwm, json, shell, tabbed and dmenu template files. It is really easy to add new templates to tm. The next section highlights the process
 
 # Adding your own template files
-Add your template files to `tm_src/templates`.
+Add your template files to `tm_src/templates` or `$XDG_CONFIG_HOME/tm/templates`. If `$XDG_CONFIG_HOME` is not set, it falls back to `$HOME/.config`. I prefer adding the templates to the `tm` config folder
 
-For example, if I want to add a python template, I will add the templates to `/path/to/tm_src/templates/colors.py`.
+For example, if I want to add a python template, I will add the templates to `tm_config/templates/colors.py`.
 
 And `colors.py` will look like this, where the numbers say the nth color.
 ```
